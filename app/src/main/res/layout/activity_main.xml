@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_marginHorizontal="20dp"
+
+
+    android:layout_width="match_parent"
+    android:gravity="center"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:text="Vehicle Infromation"
+        android:textAlignment="center"
+        android:textColor="@color/green"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/vehicleNumberField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="10dp"
+        android:hint="Enter Vehicle Number"
+        android:inputType="number"
+        android:textSize="16sp"
+        android:background="@drawable/green_shape"
+        android:textColor="@color/black" />
+
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:layout_marginVertical="10dp"
+        android:text="Search"
+        android:textSize="20sp"
+        android:visibility="visible"
+        android:id="@+id/search"
+        android:textColor="@color/white"
+        />
+
+
+    <com.google.android.material.loadingindicator.LoadingIndicator
+        android:layout_width="wrap_content"
+        android:visibility="gone"
+
+        android:layout_height="50dp"
+        android:layout_marginVertical="10dp"
+        android:textSize="20sp"
+        android:id="@+id/loader" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:background="@drawable/green_shape"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_gravity="center"
+        >
+
+        <TextView
+            android:id="@+id/ownerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Owner Name"
+            android:layout_marginVertical="10dp"
+            android:textSize="16sp"
+            android:textColor="@color/black" />
+
+
+        <TextView
+            android:id="@+id/vehicleNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vehicle Number"
+            android:layout_marginVertical="10dp"
+            android:textSize="16sp"
+            android:textColor="@color/black" />
+
+
+        <TextView
+            android:id="@+id/vehicleModel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="vehicle Model"
+            android:layout_marginVertical="10dp"
+            android:textSize="16sp"
+            android:textColor="@color/black" />
+
+
+        <TextView
+            android:id="@+id/vehicleBrand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vehicle Brand"
+            android:layout_marginVertical="10dp"
+            android:textSize="16sp"
+            android:textColor="@color/black" />
+
+
+        <TextView
+            android:id="@+id/vehicleRtoBrand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vehicle Rto Number"
+            android:layout_marginVertical="10dp"
+            android:textSize="16sp"
+            android:textColor="@color/black" />
+
+
+
+    </LinearLayout>
+
+
+</LinearLayout>
